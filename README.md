@@ -1,4 +1,4 @@
-# cdcl
+# sat-solver
 
 Conflict-driven clause learning SAT solver in C++.
 
